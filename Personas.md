@@ -32,7 +32,7 @@ Due to her software background, she wants to us unit tests and automate as much 
 
 Dan is an experienced IC designer who uses commercial IC design tools in his day job.
 He is very used to these tools, and knows all the tricks, keyboard shortcuts, and workarounds, and expects other tools to work in the same way.
-He found the Google Skywater PDK, which he is using to tape out a satellite transciever he's designing, but he is missing a lot of functionality in the open source tools.
+He found the Google Skywater PDK, which he is using to tape out a hobby project he's designing, but he is missing a lot of functionality in the open source tools.
 He finds that xschem and klayout are serviceable at drawing circuits and layouts, but has accumulated a collection of scripts to do simulations.
 
 ## Emily - University professor

@@ -1,5 +1,3 @@
-## Requirements
-
 The basics
 * Draw schematics
 * Simulate them
@@ -19,13 +17,13 @@ How?
 * **Extension API and marketplace**: Allow users to extend the software for unforeseen uses.
 * **Library of components and testbenches**: Don't reinvent everything from scratch, compose useful components and tesbenches that produce relevant figures.
 
-## Architecture suggestion
+# Architecture suggestion
 
 While maybe somewhat controversial in some circles, I think an Electron/web app is the right way forward, since it can provide a zero-install, corss-platform, responsive interface while providing a natural separation of the server proccess. I have [verified](http://pepijndevos.nl/2021/05/05/evaluating-gui-toolkits.html) that web technologies can smoothly pan/zoom through 5K mosfets and plot 10M datapoints, so performance should be no concern.
 
 This allows the frontend to be written in modern UI frameworks such as React, while the backend can be written in Python to expose scripting functionality. I suggest using Jupyter Lab for providing language kernels and an interactive simulation and plotting interface.
 
-## Inspiration
+# Inspiration
 
 * [Bret Victor: Inventing on Principle](https://www.youtube.com/watch?v=PUv66718DII&t=1406s)
 * [Rich Hickey: Simple Made easy](https://www.infoq.com/presentations/Simple-Made-Easy/)
@@ -33,7 +31,7 @@ This allows the frontend to be written in modern UI frameworks such as React, wh
 * [VS Code: Extension API](https://code.visualstudio.com/api)
 * [Figma](https://www.figma.com)
 
-## Excerpts from interview notes
+# Excerpts from interview notes
 
 Experience uses rely heavily on keyboard shortcuts:
 

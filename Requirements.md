@@ -25,6 +25,7 @@ This allows the frontend to be written in modern UI frameworks such as React, wh
 
 # Inspiration
 
+* [Analog Designer Toolbox](https://www.master-micro.com/analog-designers-toolbox)
 * [Bret Victor: Inventing on Principle](https://www.youtube.com/watch?v=PUv66718DII&t=1406s)
 * [Rich Hickey: Simple Made easy](https://www.infoq.com/presentations/Simple-Made-Easy/)
 * [Blender: search](https://docs.blender.org/manual/en/latest/interface/controls/templates/operator_search.html)

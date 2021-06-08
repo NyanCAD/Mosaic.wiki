@@ -32,6 +32,7 @@ This allows the frontend to be written in modern UI frameworks such as React, wh
 * [Blender: search](https://docs.blender.org/manual/en/latest/interface/controls/templates/operator_search.html)
 * [VS Code: Extension API](https://code.visualstudio.com/api)
 * [Figma](https://www.figma.com)
+* [TRIZ](https://en.wikipedia.org/wiki/TRIZ)
 
 # Excerpts from interview notes
 

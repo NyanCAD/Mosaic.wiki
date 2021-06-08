@@ -16,7 +16,7 @@ How?
 * **Edit on the client, simulate on the server**: Simulation is very resource intensive, and PDKs are hard to manage and shrouded in NDAs, but remote desktop provides a laggy experience.
 * **Extension API and marketplace**: Allow users to extend the software for unforeseen uses.
 * **Library of components and testbenches**: Don't reinvent everything from scratch, compose useful components and tesbenches that produce relevant figures.
-* **Gm/Id** Modern IC design is moving to a design methodology based on Gm/Id rather than overdrive voltage. Encourage and enable this.
+* **Gm/Id**: Modern IC design is moving to a design methodology based on Gm/Id rather than overdrive voltage. Encourage and enable this.
 
 # Architecture suggestion
 

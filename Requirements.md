@@ -16,6 +16,7 @@ How?
 * **Edit on the client, simulate on the server**: Simulation is very resource intensive, and PDKs are hard to manage and shrouded in NDAs, but remote desktop provides a laggy experience.
 * **Extension API and marketplace**: Allow users to extend the software for unforeseen uses.
 * **Library of components and testbenches**: Don't reinvent everything from scratch, compose useful components and tesbenches that produce relevant figures.
+* **Gm/Id** Modern IC design is moving to a design methodology based on Gm/Id rather than overdrive voltage. Encourage and enable this.
 
 # Architecture suggestion
 
@@ -136,3 +137,9 @@ Feedback
 Hierarchy
 
 > Looked into KiCad in the beginning, but the lack of hierarchy killed it. In a complex IC you can have up to 100 levels. Hierarchy is your friend because you can reuse stuff across designs.
+
+Gm/Id
+
+> He does DC calculations very carefully to make sure all the transistors are in the right operating region. For AC simulation it gets very complicated, so you have to omit a lot of details. He uses gm/Id or gm/Vo for AC. For DC he uses a simple quadratic model. For AC he only gets the limits. He plots several key parameters and uses those to estimate some AC things, which can easily be 30% off.
+
+> Analog designer toolbox: gm/id methodology

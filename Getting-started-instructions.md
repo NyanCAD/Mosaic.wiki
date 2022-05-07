@@ -56,7 +56,10 @@ The `1N4001` diode model can be selected in the same way.
 
 # Simulation
 
-1. Click the "Open simulator" icon in the top right to start the simulation UI.  
+1. Click the "Open simulator" icon in the top right to start the simulation UI. (the other button opens JupyterLab, for the adventurous)  
    ![image](https://user-images.githubusercontent.com/168609/167249523-e5dd16bd-24ad-4449-810e-9001f7bda699.png)
 2. Another set of terminal windows and firewall messages will pop up. Allow as before.  
    ![image](https://user-images.githubusercontent.com/168609/167249616-968ffe14-d9e7-4ca8-9ec7-bc91a98ba228.png)
+3. Select the type of simulation you want to run, and press "simulate"  
+   ![image](https://user-images.githubusercontent.com/168609/167250024-e5da98ce-de67-443f-86ea-7fc9b1d01ecc.png)
+4. Use the probe tool in the schematic editor to select nets to plot, or select them directly in the simulator.

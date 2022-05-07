@@ -61,5 +61,5 @@ The `1N4001` diode model can be selected in the same way.
 2. Another set of terminal windows and firewall messages will pop up. Allow as before.  
    ![image](https://user-images.githubusercontent.com/168609/167249616-968ffe14-d9e7-4ca8-9ec7-bc91a98ba228.png)
 3. Select the type of simulation you want to run, and press "simulate"  
-   ![image](https://user-images.githubusercontent.com/168609/167250024-e5da98ce-de67-443f-86ea-7fc9b1d01ecc.png)
+   ![image](https://user-images.githubusercontent.com/168609/167250176-f7f0b179-9bad-4467-b6db-6da39d648505.png)
 4. Use the probe tool in the schematic editor to select nets to plot, or select them directly in the simulator.

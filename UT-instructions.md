@@ -31,3 +31,6 @@ Note: Closing the browser does not close the app. Currently the only way to clos
 3. Double-click a schematic to open it in the editor
 
 Note: Mosaic allows collaborative editing by synchronizing the local CouchDB to that of someone else. The "schematics" database is set up to synchronize to a public cloud database. An adventurous user could experiment with the URL field of the library properties to sync up their database with that of their team mate. The local database settings can be accessed at http://localhost:5984/_utils/ (admin/admin) and needs to be configured with `httpd` `bind` `0.0.0.0` to be accessible from the outside.
+
+# Editing
+

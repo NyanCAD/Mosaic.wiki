@@ -53,3 +53,8 @@ After placing it in your schematic, click on it to select the model in the right
 The `1N4001` diode model can be selected in the same way.    
 ![image](https://user-images.githubusercontent.com/168609/167249214-40baf1fc-da33-4b4a-bdfd-dfd0025fd9cb.png)  
 ![image](https://user-images.githubusercontent.com/168609/167249240-940753af-c230-42ee-851f-5aef287e0b5c.png)
+
+# Simulation
+
+1. Click the "Open simulator" icon in the top right to start the simulation UI.  
+   ![image](https://user-images.githubusercontent.com/168609/167249523-e5dd16bd-24ad-4449-810e-9001f7bda699.png)

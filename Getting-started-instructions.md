@@ -35,3 +35,21 @@ Note: Mosaic allows collaborative editing by synchronizing the local CouchDB to 
 # Editing
 ![image](https://user-images.githubusercontent.com/168609/167248804-cd57b497-0413-4c84-ae47-b93b2c9e7224.png)
 
+You are now in the main editor where you can draw your design. Hovering the mouse over a tool will tell you what it does and what keyboard shortcut it has.
+
+* Left mouse button is used for placing elements and wires
+* Right mouse button cancels an action (as does escape)
+* Middle mouse button pans the view (or space bar + left mouse)
+* Scrolling zooms in an out
+* Elements can be selected from the left side bar (or with their shortcut, [R]esistor, [V]oltage source, etc.)
+* Wires can be placed with the pencil tool [W]
+* Selected elements can be [S]pun, [F]lipped, or [del]eted with the buttons at the top or their respective shortcuts.
+* cut/copy/paste and undo/redo works as usual
+
+**Do not forget to add a [G]round node to your design**
+
+To add a `BF199` BJT, press B or long-press the transistor icon, and select the NPN transistor.
+After placing it in your schematic, click on it to select the model in the right sidebar.
+The `1N4001` diode model can be selected in the same way.    
+![image](https://user-images.githubusercontent.com/168609/167249214-40baf1fc-da33-4b4a-bdfd-dfd0025fd9cb.png)  
+![image](https://user-images.githubusercontent.com/168609/167249240-940753af-c230-42ee-851f-5aef287e0b5c.png)

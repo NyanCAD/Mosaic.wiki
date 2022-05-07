@@ -11,6 +11,8 @@
 7. Wait for the app to start, which will take a while, open a browser window, a terminal, and some firewall prompts. Allow the firewall access and do not close the terminal. (hopefully this will be improved in the future)  
    ![image](https://user-images.githubusercontent.com/168609/167246691-5929b731-5e48-4790-85c1-2dd1e1ff27e8.png)
 
+Note: Closing the browser does not close the app. Currently the only way to close the app is from JupyterLab (http://localhost:8888/lab under File, Shut Down). If you closed the window and would like to reopen it, don't use the start icon, just navigate to http://localhost:8888/mosaic/
+
 # Setup
 
 1. Add a new library and give it a nice name  
@@ -26,3 +28,6 @@
    ![image](https://user-images.githubusercontent.com/168609/167247896-3ed161ab-6a71-4b9e-a533-158f49dcc5fb.png)
 3. Use the "+ Add schematic" button to add one or more designs to your cell  
    ![image](https://user-images.githubusercontent.com/168609/167247537-a8b5e92b-56c2-418c-8a69-f67811c5b302.png)
+3. Double-click a schematic to open it in the editor
+
+Note: Mosaic allows collaborative editing by synchronizing the local CouchDB to that of someone else. The "schematics" database is set up to synchronize to a public cloud database. An adventurous user could experiment with the URL field of the library properties to sync up their database with that of their team mate. The local database settings can be accessed at http://localhost:5984/_utils/ (admin/admin) and needs to be configured with `httpd` `bind` `0.0.0.0` to be accessible from the outside.

@@ -13,3 +13,16 @@
 
 # Setup
 
+1. Add a new library and give it a nice name  
+   ![image](https://user-images.githubusercontent.com/168609/167247152-e6b4b4a4-7f16-46fa-815f-454b4346c434.png)  
+   ![image](https://user-images.githubusercontent.com/168609/167247204-dd554a53-a79a-4f13-bbcb-c39d0dcab272.png)
+2. Use the "+ Add cell" button to add a "diode" cell, and select it in the side bar
+2. Use the arrow on the "+ Add schematic" button to "+ Add SPICE model" and name it "1N4001"  
+   ![image](https://user-images.githubusercontent.com/168609/167247653-bae56275-756e-4def-880e-0e1cff810b21.png)
+2. Set the reference template to `D{name} {ports} {properties}` and the declaration template to `.model 1N4001 D(IS=2.55E-9 RS=0.042 N=1.75 TT=5.76E-6 CJO=1.85E-11  VJ=0.75 M=0.333 BV=50 IBV=1E-5 )`  
+   ![image](https://user-images.githubusercontent.com/168609/167247721-fa866444-05da-436e-a96a-1940122fc9df.png)
+2. Repeat the above steps to add a "npn" cell with a SPICE model named "BF199" with reference template `Q{name} {ports} {properties}` and declaration template `.MODEL BF199 NPN(IS=4.031E-16 NF=0.9847 ISE=9.187E-17 NE=1.24 BF=122.5  IKF=0.065 VAF=135 NR=0.991 ISC=4.1E-13 NC=1.37 BR=5.036 IKR=0.04  VAR=8 RB=16 IRB=0.0004 RBM=8 RE=0.402 RC=5 XTB=0 EG=1.11 XTI=3 CJE=2.258E-12 VJE=0.444 MJE=0.136 TF=2.92E-10 XTF=8 VTF=8 ITF=0.14 PTF=20 CJC=9.333E-13 VJC=0.2488 MJC=0.1974 XCJC=0.86 TR=3.5E-08 CJS = 0 VJS=0.75 MJS=0.333 FC=0.9001)`
+2. Use the "+ Add cell" button to add a cell for your project, and select it in the side bar  
+   ![image](https://user-images.githubusercontent.com/168609/167247896-3ed161ab-6a71-4b9e-a533-158f49dcc5fb.png)
+3. Use the "+ Add schematic" button to add one or more designs to your cell  
+   ![image](https://user-images.githubusercontent.com/168609/167247537-a8b5e92b-56c2-418c-8a69-f67811c5b302.png)

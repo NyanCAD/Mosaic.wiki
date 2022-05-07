@@ -58,3 +58,5 @@ The `1N4001` diode model can be selected in the same way.
 
 1. Click the "Open simulator" icon in the top right to start the simulation UI.  
    ![image](https://user-images.githubusercontent.com/168609/167249523-e5dd16bd-24ad-4449-810e-9001f7bda699.png)
+2. Another set of terminal windows and firewall messages will pop up. Allow as before.  
+   ![image](https://user-images.githubusercontent.com/168609/167249616-968ffe14-d9e7-4ca8-9ec7-bc91a98ba228.png)

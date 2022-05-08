@@ -1,4 +1,5 @@
 # Installation
+## Windows
 1. Download windows-installer from the [release](https://github.com/NyanCAD/Mosaic/releases) page
 2. unzip it (right click, extract all)
 3. Run the installer
@@ -12,6 +13,17 @@
    ![image](https://user-images.githubusercontent.com/168609/167246691-5929b731-5e48-4790-85c1-2dd1e1ff27e8.png)
 
 Note: Closing the browser does not close the app. Currently the only way to close the app is from JupyterLab (http://localhost:8888/lab under File, Shut Down). If you closed the window and would like to reopen it, don't use the start icon, just navigate to http://localhost:8888/mosaic/
+
+## Mac/Linux
+
+1. Download the installer for your platform from the [release](https://github.com/NyanCAD/Mosaic/releases) page, and extract it.
+2. Open a terminal in the extracted folder and (using the relevant file name)
+```
+chmod +x Mosaic-0.5.6-Linux-x86_64.sh
+./Mosaic-0.5.6-Linux-x86_64.sh
+```
+Then follow the instructions, and activate the newly installed environment. (this step depends on your shell, and if you chose to initialize conda)
+Then start the app using `jupyter mosaic`.
 
 # Setup
 

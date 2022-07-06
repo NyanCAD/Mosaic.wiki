@@ -70,3 +70,15 @@ For a SPICE model, a reference template should be entered that is used every tim
 **Unstable** in future versions the template language could be more extensive to for example print individual ports and properties.
 
 **Unstable** the intention is that for schematics, a preview of the schematic is shown here, but this is not yet fully implemented.
+
+# Interface properties
+![image](https://user-images.githubusercontent.com/168609/177543509-85c77d27-77f5-4b51-ae3e-f6d13c98aa5e.png)
+
+**Unstable** editing interfaces is currently not very intuitive, and needs to be completely redesigned.
+
+At the top the width and height of the interface is set. This excludes a perimeter for ports. All the built-in interfaces are 1x1 and ignore these settings.
+
+Next a grid of checkboxes is shown, that indicate on which grid cells a port needs to be drawn which a wire can connect to.
+For each checked box, a text field appears that allows naming the port.
+
+And finally, an image URL can be provided for a custom icon. Note that each grid cell is 50x50 pixels. If no icon URL is provided, a generic box with pins is drawn.

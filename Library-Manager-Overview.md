@@ -27,3 +27,26 @@ On the left is a list with categories, which can be unfolded to reveal the inter
 Categories belong to schematics/models rather than interfaces, so when an interface is selected, the middle area only shows the models and schematics belonging to that interface that also belong to the current category. Selecting an interface in the "Everything" category shows all its models and schematics.
 
 **Unstable** Categories are currently assigned in the schematic properties on the right, but in the future could be drag & dropped.
+
+An interface can be renamed in a manner similar to file names, by first selecting them, and then clicking on the text again. Deleting an interface is done by selecting "delete" from the context menu.
+
+# Adding new designs
+
+![image](https://user-images.githubusercontent.com/168609/177538640-a1e05880-ed18-43a7-88d2-88c1cc621caf.png)
+
+At the top, there are two buttons to add new interfaces, schematics, and models. The "Add schematic" button can be unfolded to reveal the "Add SPICE model" button. All buttons will open a modal dialog to prompt for the name of the new interface/schematic/model.
+
+Adding a new interface adds an entry to the "Everything" category with the provided name. The interface names of built-in elements have special meaning and schematics/models under them will show up in the editor as models of these elements. The special interfaces are
+
+* `resistor`
+* `capacitor`
+* `inductor`
+* `diode`
+* `vsource`
+* `isource`
+* `nmos`
+* `pmos`
+* `npn`
+* `pnp`
+
+Once an interface has been created, you can add schematics and models to them. A schematic can be opened with Mosaic, a SPICE model only takes a template for its declaration and use.

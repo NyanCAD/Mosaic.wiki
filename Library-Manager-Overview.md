@@ -52,6 +52,7 @@ Adding a new interface adds an entry to the "Everything" category with the provi
 Once an interface has been created, you can add schematics and models to them. A schematic can be opened with Mosaic, a SPICE model only takes a template for its declaration and use.
 
 # Schematics & Models
+![image](https://user-images.githubusercontent.com/168609/177541613-0b1022f8-0c9e-4a6a-b2d5-847d50fbbe24.png)
 
 In the middle of the screen is a list of all the models and schematics of the currently selected interface that belong to the currently selected category.
 

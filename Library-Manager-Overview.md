@@ -4,12 +4,26 @@ The library manager is where you create, manage, and organize interfaces, schema
 
 In Mosaic, and interface defines the symbol and ports of a group of models/schematics that can be easily swapped out. This allows for easy adjustment of testbenches, design reuse, and testing different topologies. In Mosaic, all MOSFETs from different PDKs have the same interface, allowing to easily adapt a design to a new technology.
 
+# Workspaces
+
+![image](https://user-images.githubusercontent.com/168609/177536472-0b0f6dfe-5ab5-43ca-a2ad-03df61bcae8f.png)
+
+By default Mosaic connects to the local "schematics" database, which is synchronized with a public Cloudant database. In the bottom left it is possible to connect to a different workspace.
+
+The name of the workspace refers to a database that is stored inside your browser or desktop installation. You can choose any arbitrary name you want. If no URL is specified, your designs are only stored locally.
+
+The URL field specifies a CouchDB database, which is used to synchronize your workspace. This can be used to collaborate with other people or store your designs in the cloud.
+
+Note that only the local database in the desktop installation is accessible to the simulator, when using the in-browser storage of the online editor, a synchronization URL has to be provided to be able to simulate your designs.
+
+**Unstable** Currently to access a private cloud database the database credentials have to be provided in the URL in the form of `https://username:password@theurl`, which will be changed in the future for increased security. In a desktop installation a more secure way would be to set up replication in the local CouchDB, and leave the sync URL empty in Mosaic.
+
 # Interface Categories
+
+![image](https://user-images.githubusercontent.com/168609/177535593-e83b15a9-adfb-4fcb-abce-0330597acf07.png)
 
 On the left is a list with categories, which can be unfolded to reveal the interfaces inside them. Categories can be arbitrarily nested, and interfaces can be in multiple categories. The "Everything" category shows all the interfaces as you might expect.
 
 Categories belong to schematics/models rather than interfaces, so when an interface is selected, the middle area only shows the models and schematics belonging to that interface that also belong to the current category. Selecting an interface in the "Everything" category shows all its models and schematics.
 
 **Unstable** Categories are currently assigned in the schematic properties on the right, but in the future could be drag & dropped.
-
-![image](https://user-images.githubusercontent.com/168609/177535593-e83b15a9-adfb-4fcb-abce-0330597acf07.png)

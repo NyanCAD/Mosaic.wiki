@@ -79,6 +79,6 @@ For a SPICE model, a reference template should be entered that is used every tim
 At the top the width and height of the interface is set. This excludes a perimeter for ports. All the built-in interfaces are 1x1 and ignore these settings.
 
 Next a grid of checkboxes is shown, that indicate on which grid cells a port needs to be drawn which a wire can connect to.
-For each checked box, a text field appears that allows naming the port.
+For each checked box, a text field appears that allows naming the port. This name should correspond to a port element inside the corresponding schematics.
 
 And finally, an image URL can be provided for a custom icon. Note that each grid cell is 50x50 pixels. If no icon URL is provided, a generic box with pins is drawn.

@@ -50,3 +50,11 @@ Adding a new interface adds an entry to the "Everything" category with the provi
 * `pnp`
 
 Once an interface has been created, you can add schematics and models to them. A schematic can be opened with Mosaic, a SPICE model only takes a template for its declaration and use.
+
+# Schematics & Models
+
+In the middle of the screen is a list of all the models and schematics of the currently selected interface that belong to the currently selected category.
+
+To edit a schematic, double-click on it, press the "edit" link in the right panel, or select "edit" in the context menu.
+
+A schematic or model can be renamed in a manner similar to file names, by first selecting them, and then clicking on the text again. Deleting an interface is done by selecting "delete" from the context menu.

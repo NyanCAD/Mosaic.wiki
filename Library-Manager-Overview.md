@@ -59,3 +59,14 @@ In the middle of the screen is a list of all the models and schematics of the cu
 To edit a schematic, double-click on it, press the "edit" link in the right panel, or select "edit" in the context menu.
 
 A schematic or model can be renamed in a manner similar to file names, by first selecting them, and then clicking on the text again. Deleting an interface is done by selecting "delete" from the context menu.
+
+# Schematic & Model properties
+![image](https://user-images.githubusercontent.com/168609/177542037-34fe8fc8-3fab-4e49-9be2-100170e10e1b.png)
+
+On the top right the properties of the selected schematic or model are shown. For both types, the categories the items belongs to can be entered here. Categories are separated by a comma, and subcategories are created by a slash.
+
+For a SPICE model, a reference template should be entered that is used every time the model is inserted into the generated SPICE netlist. Next, a declaration template is provided that is only used once to define the model. This can be either a literal spice model or an include/library statement. Declaration templates are unique across models, so if the same include is used in multiple models, it is only put in the spice netlist once.
+
+**Unstable** in future versions the template language could be more extensive to for example print individual ports and properties.
+
+**Unstable** the intention is that for schematics, a preview of the schematic is shown here, but this is not yet fully implemented.

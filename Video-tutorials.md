@@ -1,0 +1,3 @@
+# Designing and simulating a simple opamp
+
+[![Drawing and simulating a simple opamp in Mosaic](https://img.youtube.com/vi/yXRP4q9PLXM/0.jpg)](https://www.youtube.com/watch?v=yXRP4q9PLXM)

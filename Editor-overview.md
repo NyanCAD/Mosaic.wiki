@@ -59,6 +59,19 @@ These tools act on the entire schematic
 1. Zoom in/out
 3. Undo/Redo
 
+## Other items
+![image](https://user-images.githubusercontent.com/168609/178006923-52e0457b-62f4-48df-9da5-1ddffd3f697b.png)
+
+The right side of the toolbar shows the following buttons
+
+1. Open the simulator
+2. Open Jupyter Lab
+3. Open the library manager
+4. **Unstable** take a snapshot (in the future there will be an UI for managing edit history)
+5. **Unstable** Theme selector (currently features the default and "classic" theme)
+
+**Unstable** most likely a hamburger menu will be added to house some of these buttons and other planned functionality
+
 The toolbar also shows a little indicator when data synchronization is in progress, followed by a checkmark that will then fade away.
 
 # Devices

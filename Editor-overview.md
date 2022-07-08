@@ -58,3 +58,22 @@ These tools act on the entire schematic
 
 1. Zoom in/out
 3. Undo/Redo
+
+# Devices
+
+![image](https://user-images.githubusercontent.com/168609/177964003-f30c136a-f37e-4481-afcc-c0c5276849e5.png)
+
+The toolbar can be used to select items to place visually, as an alternative to the [[keyboard shortcuts]]. The selected device is highlighted in dark blue. Devices that have a little arrow can be long-pressed to reveal similar devices grouped under it. 
+
+**Unstable** it will be possible to hide/collapse the device toolbar.
+
+The available devices are
+
+1. port/label (ground, supply)
+2. resistor
+3. inductor
+4. capacitor
+5. diode
+6. voltage source (current source)
+7. NMOS (PMOS, NPN, PNP)
+8. subcircuit

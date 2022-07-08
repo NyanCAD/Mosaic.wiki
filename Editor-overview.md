@@ -25,3 +25,36 @@ When a device port or wire end meets the midpoint of a wire, the wire is split u
 When a wire is drawn "through" a device, that is, a new wire crossing multiple ports of the same device, the wire is split at the ports, and the middle section removed. This allows quickly hooking up passives by drawing wires through them.
 
 ![image](https://user-images.githubusercontent.com/168609/177960304-07e17d44-faea-450c-a11d-3101bdab031d.png)
+
+By holding down **ctrl** diagonal wires can be drawn.
+
+# Toolbar
+![image](https://user-images.githubusercontent.com/168609/177961838-a573ccb3-e036-499d-a7f7-307da68e85f6.png)
+
+At the top of the screen is a toolbar, divided in three sections.
+
+## Pointer tools
+
+Only one of the following tools can be active at the same time, determining the functionality of the mouse.
+
+1. Pointer tool, for selecting and dragging elements
+2. **W**ire tool, for drawing wires
+3. **E**raser tool, for deleting elements
+4. Pan tool [**space**], for panning the view (useful on trackpads and 2-button mice)
+5. Probe tool, for plotting voltages in a connected simulator
+
+## Selection tools
+
+These tools act on the selected elements
+
+1. Spin (counter) clockwise
+3. Flip vertically/horizontally
+5. Delete
+6. Cut/Copy/Paste
+
+## Global tools
+
+These tools act on the entire schematic
+
+1. Zoom in/out (useful on tablets)
+3. Undo/Redo

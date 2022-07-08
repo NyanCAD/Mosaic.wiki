@@ -59,6 +59,8 @@ These tools act on the entire schematic
 1. Zoom in/out
 3. Undo/Redo
 
+The toolbar also shows a little indicator when data synchronization is in progress, followed by a checkmark that will then fade away.
+
 # Devices
 
 ![image](https://user-images.githubusercontent.com/168609/177964003-f30c136a-f37e-4481-afcc-c0c5276849e5.png)
@@ -77,3 +79,11 @@ The available devices are
 6. voltage source (current source)
 7. NMOS (PMOS, NPN, PNP)
 8. subcircuit
+
+# Device properties
+
+![image](https://user-images.githubusercontent.com/168609/177965886-46151938-d905-494b-9e0b-e7d9963d3c28.png)
+
+When one or more devices are selected, its properties are shown to the right.
+
+**Unstable** Currently some basic properties are available per interface, and additional ones can be passed in the "spice" field. Check the [ngspice manual](https://ngspice.sourceforge.io/docs/ngspice-manual.pdf) for the correct syntax.

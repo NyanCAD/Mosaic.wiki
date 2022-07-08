@@ -45,9 +45,9 @@ Note: pyttoresque and jupyterlab-mosaic are also available from pypi, if you wan
    ![image](https://user-images.githubusercontent.com/168609/177538640-a1e05880-ed18-43a7-88d2-88c1cc621caf.png)
 2. Set the reference template to `Q{name} {ports} {properties}` and the declaration template to `.MODEL BF199 NPN(IS=4.031E-16 NF=0.9847 ISE=9.187E-17 NE=1.24 BF=122.5  IKF=0.065 VAF=135 NR=0.991 ISC=4.1E-13 NC=1.37 BR=5.036 IKR=0.04  VAR=8 RB=16 IRB=0.0004 RBM=8 RE=0.402 RC=5 XTB=0 EG=1.11 XTI=3 CJE=2.258E-12 VJE=0.444 MJE=0.136 TF=2.92E-10 XTF=8 VTF=8 ITF=0.14 PTF=20 CJC=9.333E-13 VJC=0.2488 MJC=0.1974 XCJC=0.86 TR=3.5E-08 CJS = 0 VJS=0.75 MJS=0.333 FC=0.9001)`
 2. Use the "+ Add interface" button to add a interface for your project, and select it in the side bar  
-   ![image](https://user-images.githubusercontent.com/168609/167247896-3ed161ab-6a71-4b9e-a533-158f49dcc5fb.png)
+   ![image](https://user-images.githubusercontent.com/168609/177953960-75821829-b661-4df9-afbd-f130288f6e24.png)
 3. Use the "+ Add schematic" button to add one or more designs to your interface  
-   ![image](https://user-images.githubusercontent.com/168609/167247537-a8b5e92b-56c2-418c-8a69-f67811c5b302.png)
+   ![image](https://user-images.githubusercontent.com/168609/177954064-3f660ce1-191d-4c98-92cc-075327ebc804.png)
 3. Double-click a schematic to open it in the editor
 
 Note: Mosaic allows collaborative editing by synchronizing the local CouchDB to that of someone else. The "schematics" database is set up to synchronize to a public cloud database. An adventurous user could experiment with the URL field of the library properties to sync up their database with that of their team mate. The local database settings can be accessed at http://localhost:5984/_utils/ (admin/admin) and needs to be configured with `httpd` `bind` `0.0.0.0` to be accessible from the outside.

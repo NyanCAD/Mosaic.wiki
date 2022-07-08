@@ -14,4 +14,14 @@ In the default theme, every element has a backdrop to easily distinguish differe
 
 ![image](https://user-images.githubusercontent.com/168609/177957032-e24ca947-67b5-418e-9387-2974f1bac6ed.png)
 
-Wires are made up of straight segments. 
+Wires are made up of straight segments. Selecting a wire segment gives it a dashed line. Double-clicking a wire segment, selects all connected wires. Hovering over a wire gives it an outline, so its endpoints can be easily identified.
+
+When more than two wire ends meet in the same tile, a dot is shown to indicate a connection. When wire midpoints cross each other, no connection is formed, and no dot is shown. When a port or wire is not connected to anything, a dashed red outline is shown.
+
+![image](https://user-images.githubusercontent.com/168609/177957989-fe30686e-e1e6-42ea-9146-f56667509403.png)
+
+When a device port or wire end meets the midpoint of a wire, the wire is split up in segments. **Unstable** care must be taken when moving devices, split segments remain split, and could potentially cause unexpected connections when trying to cross over the segment endpoints with another wire.
+
+When a wire is drawn "through" a device, that is, a new wire crossing multiple ports of the same device, the wire is split at the ports, and the middle section removed. This allows quickly hooking up passives by drawing wires through them.
+
+![image](https://user-images.githubusercontent.com/168609/177960304-07e17d44-faea-450c-a11d-3101bdab031d.png)

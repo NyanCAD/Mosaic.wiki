@@ -70,6 +70,7 @@ You are now in the main editor where you can draw your design. Hovering the mous
 
 To add a `BF199` BJT, press B or long-press the transistor icon, and select the NPN transistor.
 After placing it in your schematic, click on it to select the model in the right sidebar.
+
 ![image](https://user-images.githubusercontent.com/168609/167249214-40baf1fc-da33-4b4a-bdfd-dfd0025fd9cb.png)  
 ![image](https://user-images.githubusercontent.com/168609/167249240-940753af-c230-42ee-851f-5aef287e0b5c.png)
 

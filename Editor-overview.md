@@ -56,5 +56,5 @@ These tools act on the selected elements
 
 These tools act on the entire schematic
 
-1. Zoom in/out (useful on tablets)
+1. Zoom in/out
 3. Undo/Redo

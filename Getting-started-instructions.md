@@ -38,9 +38,8 @@ Note: pyttoresque and jupyterlab-mosaic are also available from pypi, if you wan
 
 # Setup
 
-1. Add a new library and give it a nice name  
-   ![image](https://user-images.githubusercontent.com/168609/167247152-e6b4b4a4-7f16-46fa-815f-454b4346c434.png)  
-   ![image](https://user-images.githubusercontent.com/168609/167247204-dd554a53-a79a-4f13-bbcb-c39d0dcab272.png)
+1. By default you are in the "schematics" workspace, which is synchronized to the cloud. You can change the name and leave the URL field empty for an offline, non-synchronized workspace.
+   ![image](https://user-images.githubusercontent.com/168609/177536472-0b0f6dfe-5ab5-43ca-a2ad-03df61bcae8f.png)  
 2. Use the "+ Add cell" button to add a "npn" cell, and select it in the side bar
 2. Use the arrow on the "+ Add schematic" button to "+ Add SPICE model" and name it "BF199"  
    ![image](https://user-images.githubusercontent.com/168609/167247653-bae56275-756e-4def-880e-0e1cff810b21.png)

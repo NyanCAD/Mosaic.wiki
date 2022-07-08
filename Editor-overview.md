@@ -37,7 +37,7 @@ At the top of the screen is a toolbar, divided in three sections.
 
 Only one of the following tools can be active at the same time, determining the functionality of the mouse.
 
-1. Pointer tool, for selecting and dragging elements
+1. Pointer tool [**esc**], for selecting and dragging elements
 2. **W**ire tool, for drawing wires
 3. **E**raser tool, for deleting elements
 4. Pan tool [**space**], for panning the view (useful on trackpads and 2-button mice)

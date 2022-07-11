@@ -35,3 +35,4 @@ An organisation seeking to provide Mosaic to its employees, providing collaborat
 * You could provide a completely managed [JupyterHub](https://jupyter.org/hub) environment that includes the database and simulation server.
 * You could run an on-premise simulation server with NDA-protected PDK files, a hosted Cloudant database, and local Pyttoresque installations.
 * You could only run a CouchDB server to synchronize designs between employees who each run their own installations.
+* And many more options to suit your needs.

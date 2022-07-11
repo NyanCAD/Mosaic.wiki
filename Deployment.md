@@ -30,7 +30,7 @@ Since Binder does not persist the state of your Docker image, the repository is 
 
 # Custom deployment
 
-A company seeking to provide Mosaic to its employees, providing collaboration and sharing while carefully managing access to PDKs and simulators, may want to run Mosaic in various possible hybrid cloud/on-premise/local configurations. Since the web app, database, and simulation server are completely decoupled, any combination is possible.
+A company seeking to provide Mosaic to its employees, providing collaboration and sharing while carefully managing access to design files, PDKs and simulators, may want to run Mosaic in various possible hybrid cloud/on-premise/local configurations. Since the web app, database, and simulation server are completely decoupled, any combination is possible.
 
 * You could provide a completely managed [JupyterHub](https://jupyter.org/hub) environment that includes the database and simulation server.
 * You could run an on-premise simulation server with NDA-protected PDK files, a hosted Cloudant database, and local Pyttoresque installations.

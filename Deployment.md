@@ -19,3 +19,19 @@ This method is outlined in the [[Getting started instructions]]. It basically co
 The way this is done for the [desktop installer](https://github.com/NyanCAD/mosaic-installer) is by using [Constructor](https://github.com/conda/constructor) to create an installer from the relevant Conda packages. It is however also possible to install these components from source, PyPi, and distro packages.
 
 **Unstable** when using CouchDB from a distro package, there is currently no way to use it as the local database in the web app, so PouchDB will be used, with the option to synchronize to the system CouchDB. Configuration options will be provided for this in the future.
+
+# Binder (Hub)
+
+[Binder](https://mybinder.org/) is a cloud service that turns a git repository into a Docker image for running notebooks. It is based on [BinderHub](https://binderhub.readthedocs.io/en/latest/index.html) which you can deploy yourself.
+
+The [Pyttoresque-templates](https://github.com/NyanCAD/Pyttoresque-templates) repository not only contains example notebooks for running simulations, it is also a repository that can be opened in Binder for a full fledged Mosaic installation.
+
+Since Binder does not persist the state of your Docker image, the repository is configured without a local CouchDB installation, relying instead on the same Cloudant instance as the online demo. Trying to open the simulator from the online demo will in fact open the simulator on Binder.
+
+# Custom deployment
+
+A company seeking to provide Mosaic to its employees, while carefully managing access to PDKs and simulators, may want to run Mosaic in various possible hybrid cloud/on-premise/local configurations. Since the web app, database, and simulation server are completely decoupled, any combination is possible.
+
+* You could provide a completely managed [JupyterHub](https://jupyter.org/hub) environment that includes the database and simulation server.
+* You could run an on-premise simulation server with NDA-protected PDK files, a hosted Cloudant database, and local Pyttoresque installations.
+* You could only run a CouchDB server to synchronize designs between employees who each run their own installations.

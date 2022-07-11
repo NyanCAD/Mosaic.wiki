@@ -2,21 +2,6 @@ The simulator user interface is a [Panel](https://panel.holoviz.org/) applicatio
 
 The intention is for the simulator app to remain relatively simple, and use the same [[Python API]] in [Jupyter Lab](https://jupyter.org/) to create more advanced simulations, analysis, automation, and all that good stuff that would make the interface overly complex.
 
-# Setup
-![image](https://user-images.githubusercontent.com/168609/178220059-2045f9e7-8dec-4520-beaf-5933eaf30cc8.png)
-
-Pressing "Setup" from the edit page brings you to the page where you can configure the schematic and simulation server.
-
-When you click the simulate button from the schematic editor, the schematic and database are set to the one used by the schematic, so you normally would not need to change it. But if you are running the Panel app by itself, the first two fields configure the ID of the schematic in the database, and the database URL.
-
-The next fields concern the simulation server. By default a `localhost` NgSpice server is chosen, which should work for a standard desktop installation, as well as running on Binder. In a custom deployment this could be configured to connect to a simulator on another host.
-
-**Unstable** Currently Xyce support is only partially implemented, and other commercial simulators can be supported as customer demand arises.
-
-**Unstable** The last field allows you to insert arbitrary SPICE commands to configure the simulator. For example to set the temperature or customize solver options.
-
-At the bottom you can click "Edit" to return to the main edit window.
-
 # Edit
 
 ![image](https://user-images.githubusercontent.com/168609/178219086-a132eff1-42fd-4d22-a707-b68ccf6dfa2e.png)
@@ -53,3 +38,18 @@ At this point, if you use the probe tool in the schematic editor to click on a w
 At the bottom is a collapsed terminal window that displays simulator logs. If the simulation doesn't work, this is the first place to check.
 
 Below that are an "Edit" button to go back to the simulation editor, and a "Simulate" button to rerun the current simulation.
+
+# Setup
+![image](https://user-images.githubusercontent.com/168609/178220059-2045f9e7-8dec-4520-beaf-5933eaf30cc8.png)
+
+Pressing "Setup" from the edit page brings you to the page where you can configure the schematic and simulation server.
+
+When you click the simulate button from the schematic editor, the schematic and database are set to the one used by the schematic, so you normally would not need to change it. But if you are running the Panel app by itself, the first two fields configure the ID of the schematic in the database, and the database URL.
+
+The next fields concern the simulation server. By default a `localhost` NgSpice server is chosen, which should work for a standard desktop installation, as well as running on Binder. In a custom deployment this could be configured to connect to a simulator on another host.
+
+**Unstable** Currently Xyce support is only partially implemented, and other commercial simulators can be supported as customer demand arises.
+
+**Unstable** The last field allows you to insert arbitrary SPICE commands to configure the simulator. For example to set the temperature or customize solver options.
+
+At the bottom you can click "Edit" to return to the main edit window.

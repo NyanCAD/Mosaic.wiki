@@ -1,5 +1,5 @@
 
-![mosaic_arch drawio](https://user-images.githubusercontent.com/168609/178271139-f48153dc-e69d-4d97-be5f-574cc7e23973.svg)
+![mosaic_arch drawio(1)](https://user-images.githubusercontent.com/168609/178278120-fc9ed037-fdb2-47d6-bcdd-0b12584face6.svg)
 
 The Mosaic application is made up of several components.
 
@@ -11,7 +11,9 @@ The Mosaic application is made up of several components.
    * A library of analysis and plotting functions
 * Jupyter is a web server that hosts
    * JupyterLab, a Python notebook environment
-   * The Mosaic editor (static files)
+   * The Mosaic editor
    * Jupyter Server Proxy, which hosts
-      * Panel, which serves a simulation "dashboard"
+      * Panel, which serves the simulation app "dashboard"
       * CouchDB, which stores all the schematic data
+
+In the desktop installation, the editor, database, and simulation GUI are served by Jupyter, but they can all be hosted separately in a custom [[deployment]].

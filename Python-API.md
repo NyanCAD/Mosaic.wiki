@@ -45,7 +45,7 @@ Non-200 response
 class SchematicService(AbstractAsyncContextManager)
 ```
 
-A context manager for getting schematics from a CoucdDB database
+A context manager for getting schematics from a CouchDB database
 
 <a id="pyttoresque.netlist.SchematicService.__init__"></a>
 

@@ -1,20 +1,3 @@
-# Table of Contents
-
-* [pyttoresque](#pyttoresque)
-* [pyttoresque.app](#pyttoresque.app)
-* [pyttoresque.app.main](#pyttoresque.app.main)
-* [pyttoresque.netlist](#pyttoresque.netlist)
-  * [StatusError](#pyttoresque.netlist.StatusError)
-* [pyttoresque.simserver](#pyttoresque.simserver)
-  * [connect](#pyttoresque.simserver.connect)
-  * [loadFiles](#pyttoresque.simserver.loadFiles)
-  * [read](#pyttoresque.simserver.read)
-  * [stream](#pyttoresque.simserver.stream)
-  * [readAll](#pyttoresque.simserver.readAll)
-* [pyttoresque.analysis](#pyttoresque.analysis)
-* [pyttoresque.api](#pyttoresque.api)
-* [pyttoresque.api.examples.blink\_multisim](#pyttoresque.api.examples.blink_multisim)
-
 <a id="pyttoresque"></a>
 
 # pyttoresque

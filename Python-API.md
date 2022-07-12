@@ -14,6 +14,19 @@
 
 # pyttoresque.netlist
 
+This module communicates with CouchDB to fetch schematics, and generate SPICE netlists out of them.
+
+Basic usage:
+```
+async with SchematicService("http://localhost:5984/offline") as service:
+    name = "top$top"
+    seq, docs = await service.get_all_schem_docs(name)
+    print(spice_netlist(name, docs))
+```
+
+The sequence number can later be used to efficiently update the netlist with `update_schem`.
+For live updates, use `live_schem_docs`.
+
 <a id="pyttoresque.netlist.StatusError"></a>
 
 ## StatusError Objects
@@ -23,6 +36,127 @@ class StatusError(ClientError)
 ```
 
 Non-200 response
+
+<a id="pyttoresque.netlist.SchematicService"></a>
+
+## SchematicService Objects
+
+```python
+class SchematicService(AbstractAsyncContextManager)
+```
+
+A context manager for getting schematics from a CoucdDB database
+
+<a id="pyttoresque.netlist.SchematicService.__init__"></a>
+
+#### \_\_init\_\_
+
+```python
+def __init__(url)
+```
+
+Create a HTTP session with the given database URL
+
+<a id="pyttoresque.netlist.SchematicService.dbget"></a>
+
+#### dbget
+
+```python
+async def dbget(path, **kwargs)
+```
+
+Do a GET request to the given database endpoint and query parameters
+
+<a id="pyttoresque.netlist.SchematicService.dbpost"></a>
+
+#### dbpost
+
+```python
+async def dbpost(path, json, **kwargs)
+```
+
+Do a POST request to the given database endpoint, JSON data, and query parameters
+
+<a id="pyttoresque.netlist.SchematicService.dbstream"></a>
+
+#### dbstream
+
+```python
+async def dbstream(path, json, **kwargs)
+```
+
+Stream data from the given database endpoint, JSON data, and query parameters
+
+<a id="pyttoresque.netlist.SchematicService.get_docs"></a>
+
+#### get\_docs
+
+```python
+async def get_docs(name)
+```
+
+Get all the documents with the specified schematic ID
+
+<a id="pyttoresque.netlist.SchematicService.get_all_schem_docs"></a>
+
+#### get\_all\_schem\_docs
+
+```python
+async def get_all_schem_docs(name)
+```
+
+Recursively get all the documents of the specified schematic and all the subcircuits inside it.
+And all the model definitions.
+Returns a sequence number and a dictionary of schematic ID: documents.
+
+<a id="pyttoresque.netlist.SchematicService.update_schem"></a>
+
+#### update\_schem
+
+```python
+async def update_schem(seq, schem)
+```
+
+Take a sequence number and dictionary as returned by `get_all_schem_docs` and update it.
+
+<a id="pyttoresque.netlist.SchematicService.live_schem_docs"></a>
+
+#### live\_schem\_docs
+
+```python
+async def live_schem_docs(name)
+```
+
+A live stream of updated dictionaries, as returned by `get_all_schem_docs`
+
+<a id="pyttoresque.netlist.netlist"></a>
+
+#### netlist
+
+```python
+def netlist(docs, models)
+```
+
+Turn a collection of documents as returned by `get_docs` into a netlist structure.
+Returns a dictionary of device ID: {port: net}
+Usage:
+```
+async with SchematicService("http://localhost:5984/offline") as service:
+    name = "top$top"
+    seq, docs = await service.get_all_schem_docs(name)
+    print(netlist(docs[name], models))
+```
+
+<a id="pyttoresque.netlist.spice_netlist"></a>
+
+#### spice\_netlist
+
+```python
+def spice_netlist(name, schem, extra="", corner='tt', temp=None, **params)
+```
+
+Generate a spice netlist, taking a dictionary of schematic documents, and the name of the top level schematic.
+It is possible to pass extra SPICE code and specify the simulation corner.
 
 <a id="pyttoresque.simserver"></a>
 

@@ -1,4 +1,4 @@
-Installing a PDK in Mosaic consists of essentially two steps: getting the SPICE models, and adding them to the Mosaic database. The Sky130 PDK will be used as an example here, because at the time of writing it is the only open source manufacturable PDK ou there.
+Installing a PDK in Mosaic consists of essentially two steps: getting the SPICE models, and adding them to the Mosaic database. The Sky130 PDK will be used as an example here, because at the time of writing it is the only open source manufacturable PDK out there.
 
 If you're using [Pyttoresque templates](https://github.com/NyanCAD/Pyttoresque-templates) on binder, Sky130 should already be installed.
 

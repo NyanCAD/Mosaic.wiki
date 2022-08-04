@@ -2,13 +2,13 @@
 
 # pyttoresque
 
-<a id="pyttoresque.app"></a>
+<a id="pyttoresque.api"></a>
 
-# pyttoresque.app
+# pyttoresque.api
 
-<a id="pyttoresque.app.main"></a>
+<a id="pyttoresque.api.examples.blink_multisim"></a>
 
-# pyttoresque.app.main
+# pyttoresque.api.examples.blink\_multisim
 
 <a id="pyttoresque.netlist"></a>
 
@@ -249,15 +249,15 @@ async def readAll(response, io=stdout, suffix="")
 
 Read all the simulation data from a simulation command.
 
+<a id="pyttoresque.app.main"></a>
+
+# pyttoresque.app.main
+
+<a id="pyttoresque.app"></a>
+
+# pyttoresque.app
+
 <a id="pyttoresque.analysis"></a>
 
 # pyttoresque.analysis
-
-<a id="pyttoresque.api"></a>
-
-# pyttoresque.api
-
-<a id="pyttoresque.api.examples.blink_multisim"></a>
-
-# pyttoresque.api.examples.blink\_multisim
 

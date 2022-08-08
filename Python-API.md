@@ -152,7 +152,13 @@ async with SchematicService("http://localhost:5984/offline") as service:
 #### spice\_netlist
 
 ```python
-def spice_netlist(name, schem, extra="", corner='tt', temp=None, **params)
+def spice_netlist(name,
+                  schem,
+                  extra="",
+                  corner='tt',
+                  temp=None,
+                  sim="NgSpice",
+                  **params)
 ```
 
 Generate a spice netlist, taking a dictionary of schematic documents, and the name of the top level schematic.

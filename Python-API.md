@@ -164,6 +164,18 @@ def spice_netlist(name,
 Generate a spice netlist, taking a dictionary of schematic documents, and the name of the top level schematic.
 It is possible to pass extra SPICE code and specify the simulation corner.
 
+<a id="pyttoresque.netlist.ngspice_vectors"></a>
+
+#### ngspice\_vectors
+
+```python
+def ngspice_vectors(name, schem, path=())
+```
+
+Extract all the relevant vectors from the schematic,
+and format them in NgSpice syntax.
+Saves label/port net names, and vectors indicated on spice models.
+
 <a id="pyttoresque.simserver"></a>
 
 # pyttoresque.simserver

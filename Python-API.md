@@ -77,6 +77,16 @@ async def dbpost(path, json, **kwargs)
 
 Do a POST request to the given database endpoint, JSON data, and query parameters
 
+<a id="pyttoresque.netlist.SchematicService.dbput"></a>
+
+#### dbput
+
+```python
+async def dbput(path, json, **kwargs)
+```
+
+Do a PUT request to the given database endpoint, data, and query parameters
+
 <a id="pyttoresque.netlist.SchematicService.dbstream"></a>
 
 #### dbstream

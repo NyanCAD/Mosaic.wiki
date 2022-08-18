@@ -49,6 +49,5 @@ A notebook can call `pyttoresque.netlist.SchematicService.save_simulation` with 
 
 https://github.com/NyanCAD/Pyttoresque-templates/blob/main/ac_annotate.ipynb is an example of a notebook that runs a real-time operating point and AC analysis, and also annotates the bandwidth of the filter. Here it is in action:
 
-https://user-images.githubusercontent.com/168609/185378865-cc04c76d-27e2-4a51-bbb1-d844378c7ec9.mp4
-
+![output](https://user-images.githubusercontent.com/168609/185380622-c0be5d37-5a35-4f43-8261-f67d2f7d4baa.gif)
 

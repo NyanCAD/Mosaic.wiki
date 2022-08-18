@@ -4,7 +4,7 @@ The intention is for the simulator app to remain relatively simple, and use the 
 
 # Edit
 
-![image](https://user-images.githubusercontent.com/168609/178219086-a132eff1-42fd-4d22-a707-b68ccf6dfa2e.png)
+![image](https://user-images.githubusercontent.com/168609/185372214-2f8026cb-0380-477a-b8a1-d4a2f40797fd.png)
 
 This is the main window to configure a simulation. In the sidebar the type of simulation can be selected, which currently offers
 
@@ -17,11 +17,11 @@ This is the main window to configure a simulation. In the sidebar the type of si
 
 The fields of each simulation correspond directly with the fields listed in section 15.3 of the [NgSpice manual](https://ngspice.sourceforge.io/docs/ngspice-manual.pdf)
 
-The vectors field allows you to specify which vectors are saved.
-
-**Unstable** NgSpice by default saves all node voltages, but not device currents and other key parameters. These need to be specified manually here for now. The syntax for saving these vector is `@device[vector]`. A list of vectors for each device can be found in the [NgSpice manual](https://ngspice.sourceforge.io/docs/ngspice-manual.pdf).
+The vectors field allows you to specify which vectors are saved. If you select nothing, NgSpice will save all node voltages and some branch currents. The available vectors are populated from those configured in the [[library manager|library manager overview]].
 
 The "rerun on change" checkbox will watch the database for changes, and rerun the simulation if any are detected. For small designs and short simulations it can be very helpful to instantly see the result of a change, but for longer simulations it's best to manually rerun the simulation when needed.
+
+The "Back annotate" checkbox will push simulation results back to the database, where they can be picked up from the schematic editor in [[annotations]]. The intended use is for operating point analysis and small sweeps. It is possible but strongly discouraged to use this setting on transient analysis, which will potentially store millions of points in the database.
 
 At the bottom you can click "Setup" to change the connection to the database and simulator, and "Simulate" to run the simulation.
 

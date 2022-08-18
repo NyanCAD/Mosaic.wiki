@@ -1,1 +1,21 @@
-TODO
+![image](https://user-images.githubusercontent.com/168609/185366098-182c4a2c-c016-4aa5-bebb-972c623baa33.png)
+
+A schematic is not just a tool to make a simulator understand your intention, it is also a tool to document your intentions to other designers including your future self. Furthermore, real-time back-annotations from the simulator can be used as an interactive design tool.
+
+Mosaic contains several types of annotations.
+
+# Net labels
+
+![image](https://user-images.githubusercontent.com/168609/185367113-e6306f82-752c-4593-8a0e-21af54f65928.png)
+
+These are basic text labels that indicate the name and functionality of a net, and there are 4 types
+
+1. A port to indicate an input or output of the circuit
+2. A power supply symbol
+3. A ground symbol
+4. A simple net name
+
+As far as the circuit is concerned they all carry the same meaning. The net name will be used in the simulator. They will be connected to the subcircuit connection with the same name set in the [[library manager|library manager overview]]. For example, an interface with a connection called "output" will connect with the schematic net called "output" as indicated by a label on the net.
+
+![image](https://user-images.githubusercontent.com/168609/185370012-b7c587ce-b39a-49d9-a139-8d7770e3f9e6.png)
+![image](https://user-images.githubusercontent.com/168609/185370073-db3e4b9b-4541-4806-a561-e9737e5a3850.png)

@@ -18,4 +18,4 @@ These are basic text labels that indicate the name and functionality of a net, a
 As far as the circuit is concerned they all carry the same meaning. The net name will be used in the simulator. They will be connected to the subcircuit connection with the same name set in the [[library manager|library manager overview]]. For example, an interface with a connection called "output" will connect with the schematic net called "output" as indicated by a label on the net.
 
 ![image](https://user-images.githubusercontent.com/168609/185370012-b7c587ce-b39a-49d9-a139-8d7770e3f9e6.png)
-![image](https://user-images.githubusercontent.com/168609/185370073-db3e4b9b-4541-4806-a561-e9737e5a3850.png)
+![image](https://user-images.githubusercontent.com/168609/185370346-bb4789aa-518c-4972-aafe-42e9a0afa567.png)

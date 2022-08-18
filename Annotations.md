@@ -19,3 +19,9 @@ As far as the circuit is concerned they all carry the same meaning. The net name
 
 ![image](https://user-images.githubusercontent.com/168609/185370012-b7c587ce-b39a-49d9-a139-8d7770e3f9e6.png)
 ![image](https://user-images.githubusercontent.com/168609/185370346-bb4789aa-518c-4972-aafe-42e9a0afa567.png)
+
+# Text blocks
+
+These are just free-form text areas that carry no meaning to the simulator, they are purely for human consumption. You can use them to explain or draw attention to certain things, and clarify design intent.
+
+But their real power is that they are live templates that can display circuit properties and simulation results, which will update in real time when you change a parameter or run a simulation that is configured to back-annotate results.

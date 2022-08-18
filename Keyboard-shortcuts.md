@@ -31,6 +31,8 @@ Every action in Mosaic should have an easy to discover button and keyboard short
 * **p** place named port
 * **shift+p** place power supply port
 * **g** place ground node
+* **t** place [[annotations]]
+* **shift+t** place net label
 * **del** delete selected item
 * **w** select wire tool
 * **e** select eraser tool

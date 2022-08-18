@@ -84,7 +84,7 @@ The toolbar can be used to select items to place visually, as an alternative to 
 
 The available devices are
 
-1. port/label (ground, supply)
+1. port (label, ground, supply, [[annotation|annotations]])
 2. resistor
 3. inductor
 4. capacitor

@@ -222,6 +222,18 @@ async def live_schem_docs(name)
 
 A live stream of updated dictionaries, as returned by `get_all_schem_docs`
 
+<a id="pyttoresque.netlist.SchematicService.save_simulation"></a>
+
+#### save\_simulation
+
+```python
+async def save_simulation(name, data)
+```
+
+takes a schematic name and data as populated by
+`pyttoresque.simserver.stream` and saves it to the database.
+Additional keys can be added as the designer sees fit.
+
 <a id="pyttoresque.netlist.netlist"></a>
 
 #### netlist

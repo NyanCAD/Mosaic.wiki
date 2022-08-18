@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/168609/177533970-b51e7620-2ec7-428d-9964-b230938a2c98.png)
+![image](https://user-images.githubusercontent.com/168609/185373778-b81ae298-7875-4e28-ad4f-ea2d347fc42c.png)
 
 The library manager is where you create, manage, and organize interfaces, schematics and models. It is structured in 3 panels, on the left you connect to a workspace and browse interfaces grouped under categories, in the middle panel you see all the models and schematics that belong to that interface. And to the right you see all the properties of the schematic/model (top) and the interface (bottom).
 
@@ -61,11 +61,15 @@ To edit a schematic, double-click on it, press the "edit" link in the right pane
 A schematic or model can be renamed in a manner similar to file names, by first selecting them, and then clicking on the text again. Deleting an interface is done by selecting "delete" from the context menu.
 
 # Schematic & Model properties
-![image](https://user-images.githubusercontent.com/168609/177542037-34fe8fc8-3fab-4e49-9be2-100170e10e1b.png)
+![image](https://user-images.githubusercontent.com/168609/185373657-9c1290bb-63ba-4ad2-af31-6155d6a26260.png)
 
 On the top right the properties of the selected schematic or model are shown. For both types, the categories the items belongs to can be entered here. Categories are separated by a comma, and subcategories are created by a slash.
 
-For a SPICE model, a reference template should be entered that is used every time the model is inserted into the generated SPICE netlist. Next, a declaration template is provided that is only used once to define the model. This can be either a literal spice model or an include/library statement. Declaration templates are unique across models, so if the same include is used in multiple models, it is only put in the spice netlist once.
+A SPICE model is defined by several fields:
+* The simulator dialect that is being edited
+* a reference template that is used every time the model is inserted into the generated SPICE netlist
+* a declaration template is provided that is only used once to define the model. This can be either a literal spice model or an include/library statement. Declaration templates are unique across models, so if the same include is used in multiple models, it is only put in the spice netlist once.
+* the spice vectors that this model exposes (gm, vdsat, etc.), these can then be selected in the simulator for saving and plotting.
 
 **Unstable** in future versions the template language could be more extensive to for example print individual ports and properties.
 

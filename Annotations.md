@@ -22,13 +22,13 @@ As far as the circuit is concerned they all carry the same meaning. The net name
 
 # Text blocks
 
-These are just free-form text areas that carry no meaning to the simulator, they are purely for human consumption. You can use them to explain or draw attention to certain things, and clarify design intent.
+These are just free-form text areas that carry no meaning to the simulator, they are purely for human consumption. You can use them to explain or draw attention to certain things, and clarify design intent. Every device comes with a text block that shows its name and some other things by default, but they can also be placed as a stand-alone component.
 
 Their real power is that they are live templates that can display circuit properties and simulation results, which will update in real time when you change a parameter or run a simulation that is configured to back-annotate results.
 
 ## Available data
 
-Annotations have access to `schem` which is a map of device names. For example, the resistance of `R1` can be access using `schem.R1.props.resistance`.
+Annotations have access to `schem` which is a map of device names. For example, the resistance of `R1` can be access using `schem.R1.props.resistance`. Additionally, in the device-specific templates, `this` points to the current device.
 
 The other major item is `res` which is a map of simulations, which in turns contain vectors. For example, the NgSpice operating current of R1 can be obtained with `res.Operating Point.@rr1[i].0`. (operating point results are a vector of length 1)
 
